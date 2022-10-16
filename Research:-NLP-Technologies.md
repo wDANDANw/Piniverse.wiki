@@ -1,2 +1,2 @@
 ## Natural Language Processing
-Natural language processing (NLP), is considered a subbranch of artificial intelligence. The main goal for NLP is to make machines understand and process the human language in spoken words and in text. 
+Natural language processing (NLP), is considered a subbranch of artificial intelligence. The main goal for NLP is to make machines understand and process the human language in spoken words and in text. There are many existing statistical, machine learning, and deep learning tools and technologies that enable computers to process the human language, that come in text, to understand it's sentiment or meaning. These NLP tools can make it possible to analyze unstructured data
