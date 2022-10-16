@@ -1,2 +1,5 @@
 ## Natural Language Processing
 Natural language processing (NLP), is considered a subbranch of artificial intelligence. The main goal for NLP is to make machines understand and process the human language in spoken words and in text. There are many existing statistical, machine learning, and deep learning tools and technologies that enable computers to process the human language, that come in text, to understand it's sentiment or meaning. These NLP tools can make it possible to analyze large amounts of unstructured data and to process it in real time  for any use case. NLP is prominent in global positioning systems that are operated by voice commands, customer service chatbots, virtual assistants and many other consumer conveniences. 
+
+## NLP Preprocessing
+Text preprocessing should be the first step of every NLP project. Cleaning and preparing text data is important because it ensures consistency in a text for that is predictable and easily able to be analyzed by NLP tasks. 
